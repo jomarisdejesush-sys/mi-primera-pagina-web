@@ -1,0 +1,47 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primera pagina web</title>
+</head>
+<body style="background-image: url(fondo.jpg.jpg); background-size: cover; background-repeat: no-repeat;">
+   <h1 style="color: brown;">Bienvenido a mi primera página web con HTML</h1>
+
+<p style="font-size: 16px;">
+        Esta es mi primera página web con HTML, Estoy aprendiendo poco a poco sobre ella y todo sus atributos etiquetas etc.
+    </p>
+ <h2 style="color: red;">Sobre mí</h2>
+  <img src="foto-mia.JPG.jpg"alt="foto mia"width="200" height="200">
+     <p>
+        Me interesa aprender programacion mas profesionalmente, diseño, entre otras areas mas. Ademas me gustaria aprender a crear páginas atractivas usando HTML, CSS
+     entre otras.
+    
+    </p>
+   <h3 style="color: blue;">¿Qué suelo hacer en mi tiempo libre?</h3>
+   <ul style="color: red;">
+    <li>Estudiar</li>
+    <li>Ver películas</li>
+    <li>Cuidar de mi hijo</li>
+    <li>Entre otras cosas</li>
+</ul>
+
+    <h3 style="color: purple;">Cosas que me gustaría aprender más a fondo</h3>
+   <ol style="color: green;">
+    <li>A programar más profesionalmente.</li>
+    <li>Poder diseñar.</li>
+    <li>Aprender varios lenguajes de programación.</li>
+    <li>etc.</li>
+</ol>
+
+      <p style="margin-top: 30px; font-weight: bold; font-size: 24px;">
+    ¡Gracias por visitar mi página web!
+</p>
+
+</body>
+
+</html> 
+</body>
+</html>
